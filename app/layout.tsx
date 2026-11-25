@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: "A personal site built with Next.js",
 };
 
-const navLink = "text-slate-600 underline-offset-4 hover:text-teal-700 hover:underline";
+const navLink = "underline-offset-4 hover:text-teal-700 hover:underline";
 
 export default function RootLayout({
   children,
@@ -16,10 +16,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="flex min-h-screen flex-col bg-stone-50 text-slate-800 antialiased">
+      <body className="flex min-h-screen flex-col bg-stone-50 antialiased">
         <header className="border-b border-stone-200">
           <nav className="mx-auto flex max-w-3xl items-center justify-between px-6 py-4">
-            <Link href="/" className="font-serif text-lg font-semibold text-slate-900">
+            <Link href="/" className="font-serif text-lg font-semibold">
               Kent Manatad
             </Link>
             <div className="flex gap-6 text-sm">
@@ -39,7 +39,7 @@ export default function RootLayout({
         <main className="mx-auto w-full max-w-3xl flex-1 px-6 py-16">{children}</main>
 
         <footer className="border-t border-stone-200">
-          <p className="mx-auto max-w-3xl px-6 py-6 text-sm text-slate-600">
+          <p className="mx-auto max-w-3xl px-6 py-6 text-sm">
             &copy; 2026 Kent Jhuros Manatad
           </p>
         </footer>

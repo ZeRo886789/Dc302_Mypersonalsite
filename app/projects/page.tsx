@@ -23,16 +23,16 @@ const projects = [
 export default function ProjectsPage() {
   return (
     <section className="max-w-xl mx-auto px-6 py-16">
-      <h1 className="font-serif text-4xl font-semibold tracking-tight text-slate-900">
+      <h1 className="font-serif text-4xl font-semibold tracking-tight">
         Projects
       </h1>
       <ul className="mt-8 space-y-4">
         {projects.map((project) => (
           <li key={project.id} className="p-4 border border-stone-200 rounded-lg bg-white">
-            <h2 className="text-lg font-semibold text-slate-900">
+            <h2 className="text-lg font-semibold">
               {project.name}
             </h2>
-            <p className="mt-1 text-sm text-slate-600">{project.description}</p>
+            <p className="mt-1 text-sm">{project.description}</p>
           </li>
         ))}
       </ul>
