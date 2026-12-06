@@ -1,41 +1,23 @@
-export const metadata = {
-  title: "Projects | Kent Jhuros Manatad",
-};
+import { projects } from "@/lib/projects";
+import Link from "next/link";
 
-const projects = [
-  {
-    id: 1,
-    name: "Personal Portfolio Site",
-    description: "A three-page Next.js site with navigation and metadata.",
-  },
-  {
-    id: 2,
-    name: "Task Manager App",
-    description: "A web app for organizing daily tasks and deadlines.",
-  },
-  {
-    id: 3,
-    name: "Weather Dashboard",
-    description: "A dashboard that displays current weather and forecasts.",
-  },
-];
+export const metadata = {
+  title: "Projects | My Site",
+};
 
 export default function ProjectsPage() {
   return (
-    <section className="max-w-xl mx-auto px-6 py-16">
-      <h1 className="font-serif text-4xl font-semibold tracking-tight">
-        Projects
-      </h1>
-      <ul className="mt-8 space-y-4">
-        {projects.map((project) => (
-          <li key={project.id} className="p-4 border border-stone-200 rounded-lg bg-white">
-            <h2 className="text-lg font-semibold">
-              {project.name}
-            </h2>
-            <p className="mt-1 text-sm">{project.description}</p>
+    <main className="p-8">
+      <h1 className="text-2xl font-bold">Projects</h1>
+      <ul className="mt-4 space-y-2">
+        {projects.map((p) => (
+          <li key={p.slug}>
+            <Link href={`/projects/${p.slug}`} className="underline">
+              {p.name}
+            </Link>
           </li>
         ))}
       </ul>
-    </section>
+    </main>
   );
 }

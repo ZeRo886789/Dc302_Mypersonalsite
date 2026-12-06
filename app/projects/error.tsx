@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 export default function Error({
   error,
@@ -15,7 +15,7 @@ export default function Error({
         onClick={reset}
         className="mt-4 inline-block underline"
       >
-        Retry
+        Try again
       </button>
     </main>
   );
